@@ -1,0 +1,8 @@
+# Model checkpoints (exceed GitHub 100MB limit)
+checkpoints/
+checkpoints_10k/
+*.pt.bak
+
+# Python cache
+__pycache__/
+*.py[cod]
