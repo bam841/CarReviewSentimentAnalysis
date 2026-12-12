@@ -1,0 +1,181 @@
+review_text,sentiment,label,language,review_style
+Bought this compact hatchback for daily errands and it sips fuel like nothing else I have driven.,Positive,1,english,direct_positive
+Three winters in and the all-wheel drive still climbs icy hills with quiet assurance.,Positive,1,english,direct_positive
+The seats cradle my lower back on five-hour interstate trips without leaving me sore.,Positive,1,english,direct_positive
+Parking in tight downtown garages is a breeze thanks to the crisp surround camera and light steering.,Positive,1,english,direct_positive
+Cabin acoustics rival luxury sedans costing twice as much; highway conversations stay hushed.,Positive,1,english,direct_positive
+Apple CarPlay connects in two seconds flat and the physical climate knobs are a joy to use.,Positive,1,english,direct_positive
+Averaging 44 miles per gallon in mixed suburban traffic has cut my monthly fuel budget in half.,Positive,1,english,direct_positive
+Suspension absorbs broken pavement gracefully without feeling floaty around sweeping on-ramps.,Positive,1,english,direct_positive
+Sixty thousand miles on the odometer and the only shop visits have been routine oil and tire rotations.,Positive,1,english,direct_positive
+"Cargo floor folds completely flat, swallowing camping tents, coolers, and two mountain bikes effortlessly.",Positive,1,english,direct_positive
+Braking feels progressive and reassuring even during sudden torrential downpours.,Positive,1,english,direct_positive
+Headlights carve through pitch-black rural roads cleanly without blinding oncoming drivers.,Positive,1,english,direct_positive
+"I honestly braced for cramped legroom in the second row, yet tall adults stretch out without complaint.",Positive,1,english,negation_positive
+"Not a single squeak, rattle, or warning chime has bothered me in two full years of commuting.",Positive,1,english,negation_positive
+"It is hardly flashy at stoplights, yet I cannot fault how effortlessly it starts every freezing morning.",Positive,1,english,negation_positive
+Zero regrets switching from a bigger SUV; I never miss the bulky turning circle or steep fuel bills.,Positive,1,english,negation_positive
+Do not let the modest horsepower spec fool you—around town it never feels sluggish or breathless.,Positive,1,english,negation_positive
+"Nothing about the infotainment layout confuses me, and the Bluetooth has never dropped a call once.",Positive,1,english,negation_positive
+"You will not find flashy chrome gimmicks inside, just rock-solid assembly that refuses to wear out.",Positive,1,english,negation_positive
+Never once did the transmission hunt awkwardly on steep mountain grades during our family trip.,Positive,1,english,negation_positive
+Repair bills have not dented my savings at all; upkeep turned out far lighter than critics predicted.,Positive,1,english,negation_positive
+No drama in stop-and-go rush hour and not even a hint of brake fade down long descents.,Positive,1,english,negation_positive
+"The trunk lip sits a bit high for heavy groceries, yet overall practicality and reliability win me over daily.",Positive,1,english,concessive_positive
+"Although the base stereo lacks deep bass, the silky ride quality and stellar mileage make it an easy recommendation.",Positive,1,english,concessive_positive
+"Styling is understated compared to rivals, but the serene cabin and bulletproof drivetrain are worth every dollar.",Positive,1,english,concessive_positive
+"Sure, wind whispers slightly past the mirrors above 75 mph, still it remains the most comfortable commuter I have owned.",Positive,1,english,concessive_positive
+"Despite firm sport seats that take a week to get used to, cornering precision and fuel thrift are outstanding.",Positive,1,english,concessive_positive
+"The rear window is smaller than I hoped, however the blind-spot monitor and smooth hybrid powertrain make driving a pleasure.",Positive,1,english,concessive_positive
+"It took two months waiting for delivery, yet the build polish and effortless daily driving justified every week.",Positive,1,english,concessive_positive
+"Even though the paint scratches easily on gravel, the mechanical dependability and roomy interior earn top marks.",Positive,1,english,concessive_positive
+The dual-clutch gearbox shudders violently in crawl traffic and the service desk insists that is normal.,Negative,0,english,direct_negative
+Cabin rattles started around mile four thousand and now the entire dashboard buzzes over minor cracks.,Negative,0,english,direct_negative
+"Real-world fuel economy sits ten miles per gallon below the sticker, draining my budget every week.",Negative,0,english,direct_negative
+Touch-capacitive sliders for temperature and volume force my eyes off the road constantly—terrible ergonomics.,Negative,0,english,direct_negative
+Three alternator replacements inside eighteen months destroyed any confidence I had for road trips.,Negative,0,english,direct_negative
+Rear bench padding feels like a park bench; my kids complain after thirty minutes on the highway.,Negative,0,english,direct_negative
+Water pools in the passenger footwell after every heavy storm because the sunroof drains clog endlessly.,Negative,0,english,direct_negative
+Overpriced dealership parts and six-week backorders turned a minor fender sensor fix into a nightmare.,Negative,0,english,direct_negative
+"Engine groans loudly whenever merging onto the freeway, leaving me stressed at short on-ramps.",Negative,0,english,direct_negative
+Paint began flaking along the wheel arches before my second inspection—shoddy factory prep.,Negative,0,english,direct_negative
+"Adaptive cruise brakes abruptly for cars in adjacent lanes, making highway travel nerve-wracking.",Negative,0,english,direct_negative
+Resale value cratered within a year and the interior leatherette already shows cracks along the bolster.,Negative,0,english,direct_negative
+Nothing about this crossover feels refined once you leave smooth showroom asphalt.,Negative,0,english,negation_negative
+I cannot trust the electrical system anymore after the screen blacked out twice at highway speed.,Negative,0,english,negation_negative
+"Visibility out the rear quarters is not remotely safe, and the backup camera lags for three seconds.",Negative,0,english,negation_negative
+Do not expect peaceful highway cruising—tire roar makes phone calls nearly impossible.,Negative,0,english,negation_negative
+"The dealer promised hassle-free warranty coverage, yet none of the recurring sensor faults were honored.",Negative,0,english,negation_negative
+Climate control never cools the back row properly during July heatwaves no matter how high the fan spins.,Negative,0,english,negation_negative
+Steering offers no feedback whatsoever and wanders across grooved lanes constantly.,Negative,0,english,negation_negative
+Not worth a fraction of the monthly lease payment when basic door latches fail inside year one.,Negative,0,english,negation_negative
+I would never recommend this model to a friend after spending four weekends waiting on tow trucks.,Negative,0,english,negation_negative
+Hardly the frugal commuter advertised; the fuel gauge drops visibly on short errands.,Negative,0,english,negation_negative
+"The exterior lines turn heads in parking lots, yet the harsh suspension punishes your spine on every pothole.",Negative,0,english,concessive_negative
+"Although the trunk is cavernous and the speakers sound crisp, constant check-engine lights make ownership miserable.",Negative,0,english,concessive_negative
+"Seats feel plush at first glance, but terrible build quality and sluggish acceleration spoil every commute.",Negative,0,english,concessive_negative
+"Sure, the sticker price looked tempting, however frequent transmission repairs erased all the savings.",Negative,0,english,concessive_negative
+"Despite an attractive digital cockpit and panoramic roof, the engine burns oil alarmingly fast.",Negative,0,english,concessive_negative
+"It corners decently on dry roads, yet atrocious reliability and rude warranty service force me to sell it.",Negative,0,english,concessive_negative
+"Even though legroom is generous, deafening wind noise and flimsy trim ruin the entire cabin experience.",Negative,0,english,concessive_negative
+"Nice ambient lighting inside, still it stalls randomly at intersections and I regret buying it deeply.",Negative,0,english,concessive_negative
+Napakatipid nito sa gasolina kahit araw-araw akong naipit sa mabigat na trapiko papuntang trabaho.,Positive,1,tagalog,direct_positive
+Tahimik ang loob ng sasakyan at malambot ang upuan kaya hindi nakakapagod ang mahabang biyahe pa-probinsya.,Positive,1,tagalog,direct_positive
+Tatlong taon na sa amin ang kotse at regular na palit-langis lamang ang kailangan nito.,Positive,1,tagalog,direct_positive
+Napakalamig ng aircon kahit tanghaling tapat at mabilis lumamig hanggang sa likurang upuan.,Positive,1,tagalog,direct_positive
+Magaan pihitin ang manibela kaya madaling pumarada kahit sa masisikip na eskinita sa siyudad.,Positive,1,tagalog,direct_positive
+Malakas ang hatak paakyat ng bundok kahit puno ng pasahero at mabibigat na bagahe ang likuran.,Positive,1,tagalog,direct_positive
+Matibay ang pagkakagawa ng mga pinto at halatang de-kalidad ang mga materyales sa loob.,Positive,1,tagalog,direct_positive
+Napakaganda ng kapit ng preno kahit madulas ang kalsada tuwing malakas ang buhos ng ulan.,Positive,1,tagalog,direct_positive
+Maluwag ang espasyo para sa buong pamilya at kasya lahat ng gamit kapag nagbabakasyon kami.,Positive,1,tagalog,direct_positive
+Sulit na sulit ang bawat pisong ibinayad ko dahil napakaayos ng serbisyo at matibay ang makina.,Positive,1,tagalog,direct_positive
+Maliwanag ang ilaw sa gabi at malinaw ang tanaw sa kalsada kaya panatag akong magmaneho.,Positive,1,tagalog,direct_positive
+Swabe ang takbo sa lubak-lubak na daan at hindi matagtag kahit mabilis ang patakbo.,Positive,1,tagalog,direct_positive
+Hindi ako binigo ng sasakyang ito kahit minsan sa loob ng dalawang taon naming paggamit.,Positive,1,tagalog,negation_positive
+Wala akong masabing masama sa takbo ng makina; tahimik ito at hindi kailanman nag-overheat.,Positive,1,tagalog,negation_positive
+"Akala ko masikip sa likuran, ngunit hindi naman pala naiipit ang tuhod ng matatangkad na pasahero.",Positive,1,tagalog,negation_positive
+Hindi mabigat sa bulsa ang gastos sa pagpapanatili at hindi mahirap humanap ng mga piyesa.,Positive,1,tagalog,negation_positive
+Walang kalampag sa ilalim kahit araw-araw dumadaan sa mga lubak at baha sa aming lugar.,Positive,1,tagalog,negation_positive
+Hindi ka magsisisi kung ito ang pipiliin mo para sa pang-araw-araw na pagpasok ng pamilya.,Positive,1,tagalog,negation_positive
+Wala pang naging sakit ng ulo mula nang mailabas sa tindahan; hindi pa ito nasira kahit kailan.,Positive,1,tagalog,negation_positive
+Hindi maingay ang hangin sa bintana kahit mabilis na ang takbo sa maluwag na kalsada.,Positive,1,tagalog,negation_positive
+Huwag kang mag-alala sa hatak dahil hindi ito hirap umakyat kahit puno ng sakay.,Positive,1,tagalog,negation_positive
+Walang reklamo ang asawa at mga anak ko sa bawat biyahe; napakakomportable talaga nito.,Positive,1,tagalog,negation_positive
+"Medyo mataas ang unang presyo nito, ngunit bawi naman sa tibay at tipid sa gasolina.",Positive,1,tagalog,concessive_positive
+"Kahit simple lamang ang disenyo sa labas, napakahusay naman ng takbo at napakatahimik sa loob.",Positive,1,tagalog,concessive_positive
+"Bagaman maliit nang kaunti ang lalagyan ng gamit sa likod, napakasarap naman nitong imaneho araw-araw.",Positive,1,tagalog,concessive_positive
+"Matigas nang bahagya ang upuan sa simula, pero sa kalaunan ay napakaganda pala sa likod sa mahabang biyahe.",Positive,1,tagalog,concessive_positive
+"Kahit hindi ito ang pinakamabilis sa kalsada, panalo pa rin sa kaligtasan at pagiging maaasahan.",Positive,1,tagalog,concessive_positive
+"May kaunting tagal bago dumating ang rehistro, subalit napakaganda ng takbo ng sasakyan kaya masaya ako.",Positive,1,tagalog,concessive_positive
+"Simple lang ang tunog ng radyo nito, pero bawi sa lamig ng aircon at lambot ng suspensyon.",Positive,1,tagalog,concessive_positive
+"Kahit luma na ang disenyo ng panel, wala pa ring tatalo sa tibay at ginhawa ng biyaheng ito.",Positive,1,tagalog,concessive_positive
+Napakatakaw nito sa gasolina kaya halos linggo-linggo ay malaki ang gastos ko sa pagpapakarga.,Negative,0,tagalog,direct_negative
+Wala pang isang taon ay maingay na ang pang-ilalim at may kumakalampag tuwing dumadaan sa lubak.,Negative,0,tagalog,direct_negative
+Sobrang tagtag ng biyahe at nakakasakit ng balakang kapag lumagpas na ng isang oras sa kalsada.,Negative,0,tagalog,direct_negative
+Mahina ang lamig ng aircon kapag nakatigil sa matinding init at matagal bago guminhawa sa loob.,Negative,0,tagalog,direct_negative
+Palpak ang serbisyo ng talyer at inaabot ng dalawang buwan bago dumating ang simpleng piyesa.,Negative,0,tagalog,direct_negative
+Laging namamatayan ng makina sa gitna ng biyahe kaya nakakatakot na itong gamitin sa malayuan.,Negative,0,tagalog,direct_negative
+Mabilis magasgasan ang manipis na pintura at marupok ang plastik sa mga pinto.,Negative,0,tagalog,direct_negative
+Mabagal ang arangkada at hirap na hirap umakyat ng matarik na kalsada kapag may sakay sa likod.,Negative,0,tagalog,direct_negative
+Pumapasok ang tubig ulan sa gilid ng pinto at nababasa ang alpombra sa tuwing bumabagyo.,Negative,0,tagalog,direct_negative
+Napakamahal ng singil sa pagpapaayos at paulit-ulit lamang bumabalik ang sira sa kuryente.,Negative,0,tagalog,direct_negative
+Masikip ang upuan sa likuran at hindi komportable ang posisyon ng manibela para sa matangkad.,Negative,0,tagalog,direct_negative
+Nagsisisi talaga ako na binili ko ito; puro sakit ng ulo at gastos ang idinulot sa akin.,Negative,0,tagalog,direct_negative
+Hindi sulit ang napakamahal na presyo dahil parang tinipid ang kalidad ng pagkakagawa.,Negative,0,tagalog,negation_negative
+Hindi maaasahan ang preno nito kapag mabilis ang takbo; nakakakaba tuwing biglang hihinto.,Negative,0,tagalog,negation_negative
+Wala man lang maayos na suporta mula sa kumpanya kahit pasok pa sa garantiya ang nasirang bahagi.,Negative,0,tagalog,negation_negative
+Hindi ko ito mairerekomenda kaninuman dahil tatlong beses na kaming naaberya sa daan.,Negative,0,tagalog,negation_negative
+Hindi tahimik ang loob ng sasakyan; dinig na dinig ang ugong ng gulong at ingay ng hangin.,Negative,0,tagalog,negation_negative
+Huwag kayong magpaloko sa makintab na hitsura dahil hindi nagtatagal ang makina nito.,Negative,0,tagalog,negation_negative
+Hindi komportable ang upuan at hindi rin maayos ang pagpapalit ng kambyo sa mabagal na trapiko.,Negative,0,tagalog,negation_negative
+Wala nang natirang tiwala ko sa tatak na ito matapos masira ang baterya nang dalawang beses.,Negative,0,tagalog,negation_negative
+Hindi tugma ang aktwal na konsumo ng gasolina sa ipinangako ng ahente noong binili ko ito.,Negative,0,tagalog,negation_negative
+Hindi ko na uulitin ang pagkakamaling ito; sayang lamang ang pinaghirapan kong pera.,Negative,0,tagalog,negation_negative
+"Maganda nga ang porma sa labas, pero napakasirain naman ng makina at laging nasa pagawaan.",Negative,0,tagalog,concessive_negative
+"Kahit maluwag ang loob at malamig ang aircon, sobrang nakakadismaya ang biglang pagtigil ng preno.",Negative,0,tagalog,concessive_negative
+"Mukhang mamahalin ang disenyo ng loob, ngunit maingay ang takbo at mabilis lumuwag ang mga pinto.",Negative,0,tagalog,concessive_negative
+"Bagaman mabait ang kausap bago magbayad, napakabagal at walang kuwenta ang serbisyo pagkatapos.",Negative,0,tagalog,concessive_negative
+"Kahit mura ito kumpara sa ibang modelo, napakalaki naman ng gastos sa sunod-sunod na pagpapagawa.",Negative,0,tagalog,concessive_negative
+"Malakas nga ang tunog ng speaker, subalit matagtag ang suspensyon at nakakahilo ang biyahe.",Negative,0,tagalog,concessive_negative
+"Maganda sana ang kulay at ilaw, kaso hindi maaasahan sa malayuang biyahe dahil laging nagkakaaberya.",Negative,0,tagalog,concessive_negative
+"Maluwag nga ang lalagyan ng gamit, pero malakas lumaklak ng gasolina at mabagal ang hatak.",Negative,0,tagalog,concessive_negative
+"Sobrang tipid sa gas ng unit na ito, umaabot ng 16 km/L kahit daily commute sa EDSA.",Positive,1,taglish,direct_positive
+Super swabe ng ride quality at tahimik ang cabin kahit 100 kph na sa expressway.,Positive,1,taglish,direct_positive
+"Two years na sa akin ang SUV na ito at literal na PMS lang ang gastos, walang sakit ng ulo.",Positive,1,taglish,direct_positive
+"Ang lakas ng aircon kahit tirik ang araw sa tanghali, lamig agad hanggang third row.",Positive,1,taglish,direct_positive
+Solid ang handling sa likuan at ang gaan ng steering kapag nagpa-park sa mall.,Positive,1,taglish,direct_positive
+Sobrang bilis mag-connect ng wireless CarPlay at napakalinaw ng 360 camera sa gabi.,Positive,1,taglish,direct_positive
+"Sulit na sulit sa budget, maluwag ang legroom sa likod at kasya lahat ng groceries sa trunk.",Positive,1,taglish,direct_positive
+"Panalo ang ground clearance, kampante dumaan sa mataas na humps at baha sa city driving.",Positive,1,taglish,direct_positive
+Ang responsive ng brakes at walang turbo lag kapag mag-o-overtake sa NLEX.,Positive,1,taglish,direct_positive
+"Ganda ng build quality, walang creaks sa dashboard kahit pangit ang kalsada sa amin.",Positive,1,taglish,direct_positive
+"Mabilis at transparent ang service sa casa, tapos affordable din ang maintenance costs.",Positive,1,taglish,direct_positive
+"Hands down pinaka-comfortable na family car na nabili namin, happy lahat sa long drives.",Positive,1,taglish,direct_positive
+"Hindi nakakapagsisi ang upgrade, zero issues mula day one hanggang 30,000 km.",Positive,1,taglish,negation_positive
+"Akala ko mabitin sa hatak paakyat ng Tagaytay, pero hindi pala hirap kahit puno ng pasahero.",Positive,1,taglish,negation_positive
+Walang hassle sa daily driving at never pa akong tinirik sa ulan o baha.,Positive,1,taglish,negation_positive
+"Not bad at all ang fuel consumption, hindi masakit sa bulsa kahit malayo ang office.",Positive,1,taglish,negation_positive
+"Wala akong reklamo sa suspension, hindi matagtag at hindi nakakapagod sa 4-hour trip.",Positive,1,taglish,negation_positive
+Hindi nakakalito ang infotainment buttons at never nag-lag ang touchscreen.,Positive,1,taglish,negation_positive
+"Zero kalampag pa rin hanggang ngayon, hindi flimsy ang feel ng interior trim.",Positive,1,taglish,negation_positive
+Hindi ka talo sa resale value at hindi pahirapan maghanap ng replacement parts.,Positive,1,taglish,negation_positive
+Don't underestimate this compact sedan—hindi masikip sa loob at hindi maingay sa highway.,Positive,1,taglish,negation_positive
+Walang stress mag-merge sa mabilis na traffic dahil hindi sluggish ang acceleration.,Positive,1,taglish,negation_positive
+"Medyo pricey ang initial downpayment, pero bawing-bawi sa reliability at fuel efficiency.",Positive,1,taglish,concessive_positive
+"Simple lang ang exterior styling, pero super comfortable ng seats at solid ang engine performance.",Positive,1,taglish,concessive_positive
+"Kahit medyo matigas ang plastics sa door panel, panalo pa rin ang smooth ride at lamig ng AC.",Positive,1,taglish,concessive_positive
+"Maliit nang konti ang cargo space kapag nakataas ang 3rd row, pero overall sulit na sulit for the family.",Positive,1,taglish,concessive_positive
+"Although hindi ganoon kalakas ang stock speakers, tahimik naman ang cabin at super reliable araw-araw.",Positive,1,taglish,concessive_positive
+"May konting road noise sa rough asphalt, kaso napakagaan namang imaneho at ang tipid sa gas.",Positive,1,taglish,concessive_positive
+"Matagal lang nang konti ang release ng unit sa dealer, pero worth the wait dahil ang ganda ng takbo.",Positive,1,taglish,concessive_positive
+"Kahit basic lang ang tech features, rock-solid ang transmission at zero headaches sa ownership.",Positive,1,taglish,concessive_positive
+"Grabe ang lakas sa gas, 6 km/L lang sa city traffic kaya butas ang bulsa ko every week.",Negative,0,taglish,direct_negative
+Ang bilis mag-rattle ng dashboard at may kalampag agad sa suspension after 6 months.,Negative,0,taglish,direct_negative
+"Sobrang nakaka-disappoint ang after-sales sa casa, 3 months waiting sa backordered sensor.",Negative,0,taglish,direct_negative
+Jerky ang CVT transmission sa stop-and-go traffic at ayaw namang ayusin ng technicians.,Negative,0,taglish,direct_negative
+Laging nag-ffreeze ang infotainment screen at nawawala ang Bluetooth sa kalagitnaan ng biyahe.,Negative,0,taglish,direct_negative
+"Super tagtag ng suspension, ramdam mo bawat lubak hanggang sa likod.",Negative,0,taglish,direct_negative
+"Ang hina ng aircon sa tanghali, pawisan lagi ang mga sakay sa rear seat.",Negative,0,taglish,direct_negative
+Laging nasa casa dahil sa check-engine light na pabalik-balik kahit bago pa ang unit.,Negative,0,taglish,direct_negative
+"Cheap hard plastics lahat sa loob, ang bilis magasgas at natatanggal na ang door trim.",Negative,0,taglish,direct_negative
+"Overpriced for what you get, mabagal ang hatak at sobrang maingay ang engine kapag nag-o-overtake.",Negative,0,taglish,direct_negative
+"May tulo sa door seal tuwing malakas ang ulan, nakakainis at amoy kulob tuloy ang carpet.",Negative,0,taglish,direct_negative
+"Biggest regret na binili ko ito, ang taas ng maintenance cost tapos bagsak agad ang resale value.",Negative,0,taglish,direct_negative
+Hindi worth it ang monthly amortization kapag ganito kasirain ang electrical system.,Negative,0,taglish,negation_negative
+"Never again sa brand na ito, hindi reliable at hindi rin nakakatulong ang warranty claim nila.",Negative,0,taglish,negation_negative
+"Hindi tahimik ang cabin sa SLEX, halos hindi na kami magkarinigan dahil sa tire roar.",Negative,0,taglish,negation_negative
+"Hindi totoo yung advertised mileage, malayo sa reality at sobrang gastos sa fuel.",Negative,0,taglish,negation_negative
+"Wala man lang improvement kahit naka-tatlong balik na sa service center, sobrang hassle.",Negative,0,taglish,negation_negative
+Hindi smooth ang shifting at hindi rin kumpiyansa ang brakes kapag basa ang kalsada.,Negative,0,taglish,negation_negative
+Not recommended for long drives—hindi comfortable ang seats at masakit sa likod.,Negative,0,taglish,negation_negative
+"Hindi nagtagal ang battery at alternator, dalawang beses na kaming na-tow sa loob ng isang taon.",Negative,0,taglish,negation_negative
+"Huwag kayong magpadala sa poging looks, hindi dependable for daily driving.",Negative,0,taglish,negation_negative
+Walang kuwenta ang backup camera sa gabi at hindi accurate ang parking sensors.,Negative,0,taglish,negation_negative
+"Pogi nga ang exterior design sa showroom, pero puro sira naman ang gearbox after 10,000 km.",Negative,0,taglish,concessive_negative
+"Maluwag sana ang legroom at trunk, kaso sobrang lakas lumaklak ng gas at matagtag pa.",Negative,0,taglish,concessive_negative
+"Ang ganda ng digital cluster at sunroof, pero laging nag-llag ang screen at namamatayan ng makina.",Negative,0,taglish,concessive_negative
+"Mabait ang sales agent nung bibili pa lang, pero nung nagka-issue na, halos wala nang sumasagot.",Negative,0,taglish,concessive_negative
+"Kahit affordable ang sticker price, lugi ka naman sa mahal ng parts at pabalik-balik na repair.",Negative,0,taglish,concessive_negative
+"Malakas nga ang aircon, pero nakakabingi ang kalampag sa ilalim at ang hina ng hatak.",Negative,0,taglish,concessive_negative
+"Nice leather seats on paper, kaso ang bilis magbakbak at hindi worth the asking price.",Negative,0,taglish,concessive_negative
+"Okay naman ang steering sa city, pero sirain ang electronics at total letdown ang ownership experience.",Negative,0,taglish,concessive_negative

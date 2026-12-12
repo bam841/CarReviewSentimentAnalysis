@@ -1,0 +1,23 @@
+# ==============================================================================
+# Car Review Trilingual Sentiment Analysis (English + Tagalog + Taglish)
+# Isolated Python Environment Dependencies (Weeks 2–8 Deep Learning Course)
+# ==============================================================================
+# Core Scientific & Visualization Stack (Week 2)
+numpy>=1.26.0
+pandas>=2.1.0
+matplotlib>=3.8.0
+seaborn>=0.13.0
+scipy>=1.11.0
+scikit-learn>=1.4.0
+tqdm>=4.66.0
+
+# Deep Learning & GPU Acceleration (Weeks 3–8)
+# Install CUDA-matched PyTorch via https://pytorch.org/get-started/locally/
+torch>=2.4.0
+transformers>=4.45.0
+sentencepiece>=0.2.0
+
+# Jupyter & Reproducible Kernel Setup (Week 2)
+ipykernel>=6.29.0
+jupyterlab>=4.2.0
+nbformat>=5.10.0

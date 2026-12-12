@@ -1,0 +1,109 @@
+{
+  "input": "car_reviews_10000_balanced_trilingual.csv",
+  "n_rows": 10000,
+  "gates": {
+    "gate1_integrity": {
+      "passed": true,
+      "rows": 10000,
+      "nulls": 0,
+      "unique_texts": 10000,
+      "pos": 5000,
+      "neg": 5000,
+      "language_balance": {
+        "english": {
+          "total": 3334,
+          "pos": 1667,
+          "neg": 1667
+        },
+        "tagalog": {
+          "total": 3334,
+          "pos": 1667,
+          "neg": 1667
+        },
+        "taglish": {
+          "total": 3332,
+          "pos": 1666,
+          "neg": 1666
+        }
+      }
+    },
+    "gate2_fidelity": {
+      "passed": true,
+      "car_model_retention_pct": 100.0,
+      "tagalog_purity_pct": 99.97,
+      "taglish_tagalog_backbone_pct": 100.0,
+      "negation_cue_preservation_pct": 100.0,
+      "backtranslation_polarity_acc_pct": 98.0
+    },
+    "gate3_zero_shortcut": {
+      "passed": true,
+      "taglish_pos_mean_non_tl_ratio": 0.5481,
+      "taglish_neg_mean_non_tl_ratio": 0.5424,
+      "abs_mean_diff": 0.0058,
+      "pearson_r": 0.031,
+      "p_value": 0.0734
+    },
+    "gate4_diversity": {
+      "passed": true,
+      "en_unique_masked_sentences": 1619,
+      "out_unique_masked_sentences": 9080,
+      "diversity_expansion_factor": 5.61
+    },
+    "gate5_generalization": {
+      "passed": true,
+      "protocol_a": {
+        "protocol": "Protocol_A_Stratified_70_30",
+        "n_train": 7000,
+        "n_val": 3000,
+        "train_acc_pct": 100.0,
+        "val_acc_pct": 99.9,
+        "gap_pct": 0.1,
+        "val_macro_f1": 0.999,
+        "per_language_val_acc_pct": {
+          "english": 100.0,
+          "tagalog": 99.7,
+          "taglish": 100.0
+        },
+        "per_style_val_acc_pct": {
+          "direct_negative": 100.0,
+          "direct_positive": 99.89,
+          "negation_negative": 100.0,
+          "negation_positive": 99.56,
+          "original_negative": 100.0,
+          "original_positive": 100.0
+        },
+        "unseen_val_word_types_pct": {
+          "english": 0.29,
+          "tagalog": 9.89,
+          "taglish": 3.68
+        }
+      },
+      "protocol_b": {
+        "protocol": "Protocol_B_Unseen_Source_generated_v3",
+        "n_train": 7000,
+        "n_val": 3000,
+        "train_acc_pct": 100.0,
+        "val_acc_pct": 98.4,
+        "gap_pct": 1.6,
+        "val_macro_f1": 0.984,
+        "per_language_val_acc_pct": {
+          "english": 99.7,
+          "tagalog": 96.2,
+          "taglish": 99.3
+        },
+        "per_style_val_acc_pct": {
+          "direct_negative": 98.48,
+          "direct_positive": 97.62,
+          "negation_negative": 100.0,
+          "negation_positive": 98.44
+        },
+        "unseen_val_word_types_pct": {
+          "english": 10.68,
+          "tagalog": 22.75,
+          "taglish": 18.64
+        }
+      }
+    }
+  },
+  "all_gates_passed": true
+}

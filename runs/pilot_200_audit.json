@@ -1,0 +1,107 @@
+{
+  "input": "checkpoints_tl_translation/pilot_200.csv",
+  "n_rows": 200,
+  "gates": {
+    "gate1_integrity": {
+      "passed": true,
+      "rows": 200,
+      "nulls": 0,
+      "unique_texts": 200,
+      "pos": 100,
+      "neg": 100,
+      "language_balance": {
+        "english": {
+          "total": 68,
+          "pos": 34,
+          "neg": 34
+        },
+        "tagalog": {
+          "total": 66,
+          "pos": 33,
+          "neg": 33
+        },
+        "taglish": {
+          "total": 66,
+          "pos": 33,
+          "neg": 33
+        }
+      }
+    },
+    "gate2_fidelity": {
+      "passed": true,
+      "car_model_retention_pct": 100.0,
+      "tagalog_purity_pct": 100.0,
+      "taglish_tagalog_backbone_pct": 100.0,
+      "negation_cue_preservation_pct": 100.0
+    },
+    "gate3_zero_shortcut": {
+      "passed": true,
+      "taglish_pos_mean_non_tl_ratio": 0.5228,
+      "taglish_neg_mean_non_tl_ratio": 0.5536,
+      "abs_mean_diff": 0.0308,
+      "pearson_r": -0.146,
+      "p_value": 0.2421
+    },
+    "gate4_diversity": {
+      "passed": true,
+      "en_unique_masked_sentences": 396,
+      "out_unique_masked_sentences": 539,
+      "diversity_expansion_factor": 1.36
+    },
+    "gate5_generalization": {
+      "passed": true,
+      "protocol_a": {
+        "protocol": "Protocol_A_Stratified_70_30",
+        "n_train": 140,
+        "n_val": 60,
+        "train_acc_pct": 100.0,
+        "val_acc_pct": 76.67,
+        "gap_pct": 23.33,
+        "val_macro_f1": 0.7656,
+        "per_language_val_acc_pct": {
+          "english": 65.0,
+          "tagalog": 75.0,
+          "taglish": 90.0
+        },
+        "per_style_val_acc_pct": {
+          "direct_negative": 72.73,
+          "direct_positive": 85.0,
+          "negation_negative": 62.5,
+          "negation_positive": 75.0,
+          "original_positive": 100.0
+        },
+        "unseen_val_word_types_pct": {
+          "english": 44.02,
+          "tagalog": 39.9,
+          "taglish": 46.14
+        }
+      },
+      "protocol_b": {
+        "protocol": "Protocol_B_Unseen_Source_generated_v3",
+        "n_train": 140,
+        "n_val": 60,
+        "train_acc_pct": 100.0,
+        "val_acc_pct": 80.0,
+        "gap_pct": 20.0,
+        "val_macro_f1": 0.7991,
+        "per_language_val_acc_pct": {
+          "english": 90.0,
+          "tagalog": 75.0,
+          "taglish": 75.0
+        },
+        "per_style_val_acc_pct": {
+          "direct_negative": 85.71,
+          "direct_positive": 76.19,
+          "negation_negative": 88.89,
+          "negation_positive": 66.67
+        },
+        "unseen_val_word_types_pct": {
+          "english": 41.19,
+          "tagalog": 42.09,
+          "taglish": 51.05
+        }
+      }
+    }
+  },
+  "all_gates_passed": true
+}

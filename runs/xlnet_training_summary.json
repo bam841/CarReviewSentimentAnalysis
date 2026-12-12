@@ -1,0 +1,36 @@
+{
+  "model_11_xlnet_base": {
+    "display_name": "11. XLNet-Base (English Baseline)",
+    "hf_repo": "xlnet/xlnet-base-cased",
+    "best_epoch": 8,
+    "val_acc": 93.73,
+    "val_loss": 0.1511,
+    "test_acc": 93.4,
+    "test_loss": 0.1682,
+    "gold_acc": 69.44,
+    "gold_loss": 0.7218,
+    "gold_en": 86.7,
+    "gold_tl": 58.3,
+    "gold_tg": 63.3,
+    "hos_val_acc": 99.81,
+    "hos_test_acc": 63.65,
+    "hos_test_loss": 1.1575
+  },
+  "model_12_xlnet_tagalog": {
+    "display_name": "12. XLNet-Tagalog (scaredmeow)",
+    "hf_repo": "scaredmeow/xlnet-tagalog-base",
+    "best_epoch": 7,
+    "val_acc": 95.0,
+    "val_loss": 0.1458,
+    "test_acc": 93.53,
+    "test_loss": 0.1822,
+    "gold_acc": 72.78,
+    "gold_loss": 0.7078,
+    "gold_en": 83.3,
+    "gold_tl": 60.0,
+    "gold_tg": 75.0,
+    "hos_val_acc": 99.72,
+    "hos_test_acc": 40.0,
+    "hos_test_loss": 1.604
+  }
+}

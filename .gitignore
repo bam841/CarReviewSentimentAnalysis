@@ -1,6 +1,10 @@
-# Model checkpoints (exceed GitHub 100MB limit)
+# Model checkpoints and packaged weights (exceed GitHub 100MB limit)
 checkpoints/
 checkpoints_10k/
+checkpoints_bilingual/
+checkpoints_dl_course/
+checkpoints_tl_translation/
+packaged_newest_trilingual/
 *.pt.bak
 
 # Python cache
